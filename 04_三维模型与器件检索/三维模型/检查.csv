@@ -1,0 +1,315 @@
+﻿支架,对象,组,包盒重叠mm,相交面配对数
+Frame | body.047,coil-196 | turned,coil-196,[32.     7.647 13.4  ],0
+Frame | body.047,coil-196 | turned.001,coil-196,[32.     7.997  1.1  ],0
+Frame | body.047,coil-196 | turned.002,coil-196,[32.     7.997  1.1  ],0
+Frame | body.047,coil-196 | turned.003,coil-196,[32.     7.997  1.   ],0
+Frame | body.047,coil-196 | turned.004,coil-196,[32.     7.997  1.   ],0
+Frame | body.047,coil-196 | turned.005,coil-196,[32.     7.997  1.   ],0
+Frame | body.047,coil-196 | turned.006,coil-196,[32.     7.997  1.   ],0
+Frame | body.047,coil-196 | turned.007,coil-196,[32.     7.997  1.   ],0
+Frame | body.047,coil-196 | turned.008,coil-196,[32.     7.997  1.   ],0
+Frame | body.047,coil-196 | turned.009,coil-196,[32.     7.997  1.   ],0
+Frame | body.047,coil-196 | turned.010,coil-196,[32.     7.997  1.   ],0
+Frame | body.047,coil-196 | turned.011,coil-196,[32.     7.997  1.   ],0
+Frame | body.047,coil-196 | turned.012,coil-196,[32.     7.997  1.   ],0
+Frame | body.047,coil196 | turned,coil196,[32.     7.647 13.4  ],0
+Frame | body.047,coil196 | turned.001,coil196,[32.     7.997  1.1  ],0
+Frame | body.047,coil196 | turned.002,coil196,[32.     7.997  1.1  ],0
+Frame | body.047,coil196 | turned.003,coil196,[32.     7.997  1.   ],0
+Frame | body.047,coil196 | turned.004,coil196,[32.     7.997  1.   ],0
+Frame | body.047,coil196 | turned.005,coil196,[32.     7.997  1.   ],0
+Frame | body.047,coil196 | turned.006,coil196,[32.     7.997  1.   ],0
+Frame | body.047,coil196 | turned.007,coil196,[32.     7.997  1.   ],0
+Frame | body.047,coil196 | turned.008,coil196,[32.     7.997  1.   ],0
+Frame | body.047,coil196 | turned.009,coil196,[32.     7.997  1.   ],0
+Frame | body.047,coil196 | turned.010,coil196,[32.     7.997  1.   ],0
+Frame | body.047,coil196 | turned.011,coil196,[32.     7.997  1.   ],0
+Frame | body.047,coil196 | turned.012,coil196,[32.     7.997  1.   ],0
+Frame | body.050,coil-196 | turned,coil-196,[ 7.   0.4 13.4],0
+Frame | body.050,coil-196 | turned.001,coil-196,[7.  0.4 1.1],0
+Frame | body.050,coil-196 | turned.002,coil-196,[7.  0.4 1.1],0
+Frame | body.050,coil-196 | turned.003,coil-196,[7.  0.4 1. ],0
+Frame | body.050,coil-196 | turned.004,coil-196,[7.  0.4 1. ],0
+Frame | body.050,coil-196 | turned.005,coil-196,[7.  0.4 1. ],0
+Frame | body.050,coil-196 | turned.006,coil-196,[7.  0.4 1. ],0
+Frame | body.050,coil-196 | turned.007,coil-196,[7.  0.4 1. ],0
+Frame | body.050,coil-196 | turned.008,coil-196,[7.  0.4 1. ],0
+Frame | body.050,coil-196 | turned.009,coil-196,[7.  0.4 1. ],0
+Frame | body.050,coil-196 | turned.010,coil-196,[7.  0.4 1. ],0
+Frame | body.050,coil-196 | turned.011,coil-196,[7.  0.4 1. ],0
+Frame | body.050,coil-196 | turned.012,coil-196,[7.  0.4 1. ],0
+Frame | body.050,coil196 | turned,coil196,[ 7.   0.4 13.4],0
+Frame | body.050,coil196 | turned.001,coil196,[7.  0.4 1.1],0
+Frame | body.050,coil196 | turned.002,coil196,[7.  0.4 1.1],0
+Frame | body.050,coil196 | turned.003,coil196,[7.  0.4 1. ],0
+Frame | body.050,coil196 | turned.004,coil196,[7.  0.4 1. ],0
+Frame | body.050,coil196 | turned.005,coil196,[7.  0.4 1. ],0
+Frame | body.050,coil196 | turned.006,coil196,[7.  0.4 1. ],0
+Frame | body.050,coil196 | turned.007,coil196,[7.  0.4 1. ],0
+Frame | body.050,coil196 | turned.008,coil196,[7.  0.4 1. ],0
+Frame | body.050,coil196 | turned.009,coil196,[7.  0.4 1. ],0
+Frame | body.050,coil196 | turned.010,coil196,[7.  0.4 1. ],0
+Frame | body.050,coil196 | turned.011,coil196,[7.  0.4 1. ],0
+Frame | body.050,coil196 | turned.012,coil196,[7.  0.4 1. ],0
+Frame | turned.008,F19-U150 | turned.001,F19-U150,[ 0.85 14.    0.2 ],16
+Frame | turned.008,F19-U150 | turned.002,F19-U150,[ 0.85 14.    0.2 ],17
+Frame | turned.012,Rmix | turned.001,Rmix,[14.  14.   0.2],16
+Frame | turned.012,Rmix | turned.002,Rmix,[14.  14.   0.2],18
+Frame | turned.016,RQWP | turned,RQWP,[14.    14.     0.025],10
+Frame | turned.016,RQWP | turned.001,RQWP,[14.     6.938  0.219],22
+Frame | turned.016,RQWP | turned.002,RQWP,[14.     6.938  0.152],16
+Frame | turned.020,RL4 | turned,RL4,[14.    14.     0.025],10
+Frame | turned.020,RL4 | turned.001,RL4,[14.     6.938  0.219],22
+Frame | turned.020,RL4 | turned.002,RL4,[14.     6.938  0.152],16
+Frame | turned.024,F19-U250 | turned.001,F19-U250,[ 1.  16.   0.2],20
+Frame | turned.024,F19-U250 | turned.002,F19-U250,[ 1.  16.   0.2],20
+Frame | turned.025,upper | turned,upper,[12.298 16.     4.298],50
+Frame | turned.025,upper | turned.001,upper,[ 4.386 16.     4.376],20
+Frame | turned.026,lower | turned,lower,[13.298 18.     4.298],72
+Frame | turned.026,lower | turned.001,lower,[ 5.386 18.     4.376],24
+Frame | turned.030,coil-115 | turned,coil-115,[54. 54.  9.],0
+Frame | turned.030,coil-115 | turned.011,coil-115,[54. 54.  1.],0
+Frame | turned.030,coil-115 | turned.012,coil-115,[54. 54.  1.],0
+Frame | turned.030,coil-115 | turned.013,coil-115,[54. 54.  1.],0
+Frame | turned.030,coil-115 | turned.014,coil-115,[54. 54.  1.],0
+Frame | turned.030,coil-115 | turned.015,coil-115,[54. 54.  1.],0
+Frame | turned.030,coil-115 | turned.016,coil-115,[54. 54.  1.],0
+Frame | turned.030,coil-115 | turned.017,coil-115,[54. 54.  1.],0
+Frame | turned.030,coil-115 | turned.018,coil-115,[54.  54.   0.4],0
+Frame | turned.030,read S25-02_1 to lower | route,read S25-02_1 to lower,[6. 6. 9.],0
+Frame | turned.030,S25-02_1 | turned.004,S25-02_1,[52. 52.  9.],256
+Frame | turned.030,S25-02_1 | turned.013,S25-02_1,[52.56 52.56  0.82],336
+Frame | turned.030,S25-02_1 | turned.014,S25-02_1,[52.56 52.56  0.82],336
+Frame | turned.030,S25-02_1 | turned.015,S25-02_1,[52.56 52.56  0.82],336
+Frame | turned.030,S25-02_1 | turned.016,S25-02_1,[52.56 52.56  0.82],336
+Frame | turned.031,coil150 | turned,coil150,[3.7 8.  8. ],0
+Frame | turned.031,coil150 | turned.001,coil150,[1.1 8.  8. ],0
+Frame | turned.031,coil150 | turned.003,coil150,[1. 8. 8.],0
+Frame | turned.031,coil150 | turned.004,coil150,[1. 8. 8.],0
+Frame | turned.031,coil150 | turned.005,coil150,[0.5 8.  8. ],0
+Frame | turned.031,coil-115 | turned,coil-115,[46.  8.  8.],0
+Frame | turned.031,coil-115 | turned.011,coil-115,[46.   8.   0.7],0
+Frame | turned.031,coil-115 | turned.012,coil-115,[46.  8.  1.],0
+Frame | turned.031,coil-115 | turned.013,coil-115,[46.  8.  1.],0
+Frame | turned.031,coil-115 | turned.014,coil-115,[46.  8.  1.],0
+Frame | turned.031,coil-115 | turned.015,coil-115,[46.  8.  1.],0
+Frame | turned.031,coil-115 | turned.016,coil-115,[46.  8.  1.],0
+Frame | turned.031,coil-115 | turned.017,coil-115,[46.  8.  1.],0
+Frame | turned.031,S25-02_1 | turned.013,S25-02_1,[0.28 8.   0.82],32
+Frame | turned.031,S25-02_1 | turned.014,S25-02_1,[0.28 8.   0.82],44
+Frame | turned.031,S25-02_1 | turned.015,S25-02_1,[0.28 8.   0.82],42
+Frame | turned.031,S25-02_1 | turned.016,S25-02_1,[0.28 8.   0.82],30
+Frame | turned.032,coil115 | turned,coil115,[54. 54.  9.],0
+Frame | turned.032,coil115 | turned.011,coil115,[54. 54.  1.],0
+Frame | turned.032,coil115 | turned.012,coil115,[54. 54.  1.],0
+Frame | turned.032,coil115 | turned.013,coil115,[54. 54.  1.],0
+Frame | turned.032,coil115 | turned.014,coil115,[54. 54.  1.],0
+Frame | turned.032,coil115 | turned.015,coil115,[54. 54.  1.],0
+Frame | turned.032,coil115 | turned.016,coil115,[54. 54.  1.],0
+Frame | turned.032,coil115 | turned.017,coil115,[54. 54.  1.],0
+Frame | turned.032,coil115 | turned.018,coil115,[54.  54.   0.4],0
+Frame | turned.032,common upper to S25-01_1 | route,common upper to S25-01_1,[6. 6. 9.],0
+Frame | turned.032,S25-01_1 | turned.004,S25-01_1,[52. 52.  9.],256
+Frame | turned.032,S25-01_1 | turned.013,S25-01_1,[52.56 52.56  0.82],336
+Frame | turned.032,S25-01_1 | turned.014,S25-01_1,[52.56 52.56  0.82],336
+Frame | turned.032,S25-01_1 | turned.015,S25-01_1,[52.56 52.56  0.82],336
+Frame | turned.032,S25-01_1 | turned.016,S25-01_1,[52.56 52.56  0.82],336
+Frame | turned.033,coil150 | turned,coil150,[3.7 8.  8. ],0
+Frame | turned.033,coil150 | turned.001,coil150,[1.1 8.  8. ],0
+Frame | turned.033,coil150 | turned.003,coil150,[1. 8. 8.],0
+Frame | turned.033,coil150 | turned.004,coil150,[1. 8. 8.],0
+Frame | turned.033,coil150 | turned.005,coil150,[0.5 8.  8. ],0
+Frame | turned.033,coil115 | turned,coil115,[46.  8.  8.],0
+Frame | turned.033,coil115 | turned.011,coil115,[46.   8.   0.7],0
+Frame | turned.033,coil115 | turned.012,coil115,[46.  8.  1.],0
+Frame | turned.033,coil115 | turned.013,coil115,[46.  8.  1.],0
+Frame | turned.033,coil115 | turned.014,coil115,[46.  8.  1.],0
+Frame | turned.033,coil115 | turned.015,coil115,[46.  8.  1.],0
+Frame | turned.033,coil115 | turned.016,coil115,[46.  8.  1.],0
+Frame | turned.033,coil115 | turned.017,coil115,[46.  8.  1.],0
+Frame | turned.033,S25-01_1 | turned.013,S25-01_1,[0.28 8.   0.82],30
+Frame | turned.033,S25-01_1 | turned.014,S25-01_1,[0.28 8.   0.82],42
+Frame | turned.033,S25-01_1 | turned.015,S25-01_1,[0.28 8.   0.82],44
+Frame | turned.033,S25-01_1 | turned.016,S25-01_1,[0.28 8.   0.82],32
+Frame | turned.034,coil-150 | turned,coil-150,[11.7   12.    48.647],0
+Frame | turned.034,coil-150 | turned.002,coil-150,[ 1.1   12.    48.997],0
+Frame | turned.034,coil-150 | turned.003,coil-150,[ 0.1   12.    48.997],0
+Frame | turned.034,coil-150 | turned.004,coil-150,[ 1.    12.    48.997],0
+Frame | turned.034,coil-150 | turned.005,coil-150,[ 1.    12.    48.997],0
+Frame | turned.034,coil-150 | turned.006,coil-150,[ 1.    12.    48.997],0
+Frame | turned.034,coil-150 | turned.007,coil-150,[ 1.    12.    48.997],0
+Frame | turned.034,coil-150 | turned.008,coil-150,[ 1.    12.    48.997],0
+Frame | turned.034,coil-150 | turned.009,coil-150,[ 1.    12.    48.997],0
+Frame | turned.034,coil-150 | turned.010,coil-150,[ 1.    12.    48.997],0
+Frame | turned.034,coil-150 | turned.011,coil-150,[ 1.    12.    48.997],0
+Frame | turned.034,coil-150 | turned.012,coil-150,[ 1.    12.    48.997],0
+Frame | body.066,coil-150 | turned,coil-150,[13.4 15.  17. ],0
+Frame | body.066,coil-150 | turned.001,coil-150,[ 1.1 15.  17. ],0
+Frame | body.066,coil-150 | turned.002,coil-150,[ 1.1 15.  17. ],0
+Frame | body.066,coil-150 | turned.003,coil-150,[ 1. 15. 17.],0
+Frame | body.066,coil-150 | turned.004,coil-150,[ 1. 15. 17.],0
+Frame | body.066,coil-150 | turned.005,coil-150,[ 1. 15. 17.],0
+Frame | body.066,coil-150 | turned.006,coil-150,[ 1. 15. 17.],0
+Frame | body.066,coil-150 | turned.007,coil-150,[ 1. 15. 17.],0
+Frame | body.066,coil-150 | turned.008,coil-150,[ 1. 15. 17.],0
+Frame | body.066,coil-150 | turned.009,coil-150,[ 1. 15. 17.],0
+Frame | body.066,coil-150 | turned.010,coil-150,[ 1. 15. 17.],0
+Frame | body.066,coil-150 | turned.011,coil-150,[ 1. 15. 17.],0
+Frame | body.066,coil-150 | turned.012,coil-150,[ 1. 15. 17.],0
+Frame | body.066,coil-196 | turned,coil-196,[16.  15.  13.2],0
+Frame | body.066,coil-196 | turned.001,coil-196,[16.  15.   1.1],0
+Frame | body.066,coil-196 | turned.002,coil-196,[16.  15.   0.6],0
+Frame | body.066,coil-196 | turned.003,coil-196,[16. 15.  1.],0
+Frame | body.066,coil-196 | turned.004,coil-196,[16. 15.  1.],0
+Frame | body.066,coil-196 | turned.005,coil-196,[16. 15.  1.],0
+Frame | body.066,coil-196 | turned.006,coil-196,[16. 15.  1.],0
+Frame | body.066,coil-196 | turned.007,coil-196,[16. 15.  1.],0
+Frame | body.066,coil-196 | turned.008,coil-196,[16. 15.  1.],0
+Frame | body.066,coil-196 | turned.009,coil-196,[16. 15.  1.],0
+Frame | body.066,coil-196 | turned.010,coil-196,[16. 15.  1.],0
+Frame | body.066,coil-196 | turned.011,coil-196,[16. 15.  1.],0
+Frame | body.066,coil-196 | turned.012,coil-196,[16. 15.  1.],0
+Frame | turned.038,coil-150 | turned,coil-150,[11.7   12.    48.647],0
+Frame | turned.038,coil-150 | turned.002,coil-150,[ 1.1   12.    48.997],0
+Frame | turned.038,coil-150 | turned.003,coil-150,[ 0.1   12.    48.997],0
+Frame | turned.038,coil-150 | turned.004,coil-150,[ 1.    12.    48.997],0
+Frame | turned.038,coil-150 | turned.005,coil-150,[ 1.    12.    48.997],0
+Frame | turned.038,coil-150 | turned.006,coil-150,[ 1.    12.    48.997],0
+Frame | turned.038,coil-150 | turned.007,coil-150,[ 1.    12.    48.997],0
+Frame | turned.038,coil-150 | turned.008,coil-150,[ 1.    12.    48.997],0
+Frame | turned.038,coil-150 | turned.009,coil-150,[ 1.    12.    48.997],0
+Frame | turned.038,coil-150 | turned.010,coil-150,[ 1.    12.    48.997],0
+Frame | turned.038,coil-150 | turned.011,coil-150,[ 1.    12.    48.997],0
+Frame | turned.038,coil-150 | turned.012,coil-150,[ 1.    12.    48.997],0
+Frame | body.067,coil-150 | turned,coil-150,[13.4 15.  17. ],0
+Frame | body.067,coil-150 | turned.001,coil-150,[ 1.1 15.  17. ],0
+Frame | body.067,coil-150 | turned.002,coil-150,[ 1.1 15.  17. ],0
+Frame | body.067,coil-150 | turned.003,coil-150,[ 1. 15. 17.],0
+Frame | body.067,coil-150 | turned.004,coil-150,[ 1. 15. 17.],0
+Frame | body.067,coil-150 | turned.005,coil-150,[ 1. 15. 17.],0
+Frame | body.067,coil-150 | turned.006,coil-150,[ 1. 15. 17.],0
+Frame | body.067,coil-150 | turned.007,coil-150,[ 1. 15. 17.],0
+Frame | body.067,coil-150 | turned.008,coil-150,[ 1. 15. 17.],0
+Frame | body.067,coil-150 | turned.009,coil-150,[ 1. 15. 17.],0
+Frame | body.067,coil-150 | turned.010,coil-150,[ 1. 15. 17.],0
+Frame | body.067,coil-150 | turned.011,coil-150,[ 1. 15. 17.],0
+Frame | body.067,coil-150 | turned.012,coil-150,[ 1. 15. 17.],0
+Frame | body.067,coil-196 | turned,coil-196,[16.  15.  13.2],0
+Frame | body.067,coil-196 | turned.001,coil-196,[16.  15.   1.1],0
+Frame | body.067,coil-196 | turned.002,coil-196,[16.  15.   0.6],0
+Frame | body.067,coil-196 | turned.003,coil-196,[16. 15.  1.],0
+Frame | body.067,coil-196 | turned.004,coil-196,[16. 15.  1.],0
+Frame | body.067,coil-196 | turned.005,coil-196,[16. 15.  1.],0
+Frame | body.067,coil-196 | turned.006,coil-196,[16. 15.  1.],0
+Frame | body.067,coil-196 | turned.007,coil-196,[16. 15.  1.],0
+Frame | body.067,coil-196 | turned.008,coil-196,[16. 15.  1.],0
+Frame | body.067,coil-196 | turned.009,coil-196,[16. 15.  1.],0
+Frame | body.067,coil-196 | turned.010,coil-196,[16. 15.  1.],0
+Frame | body.067,coil-196 | turned.011,coil-196,[16. 15.  1.],0
+Frame | body.067,coil-196 | turned.012,coil-196,[16. 15.  1.],0
+Frame | turned.042,coil150 | turned,coil150,[11.7   12.    48.647],0
+Frame | turned.042,coil150 | turned.001,coil150,[ 1.1   12.    48.997],0
+Frame | turned.042,coil150 | turned.003,coil150,[ 1.    12.    48.997],0
+Frame | turned.042,coil150 | turned.004,coil150,[ 1.    12.    48.997],0
+Frame | turned.042,coil150 | turned.005,coil150,[ 1.    12.    48.997],0
+Frame | turned.042,coil150 | turned.006,coil150,[ 1.    12.    48.997],0
+Frame | turned.042,coil150 | turned.007,coil150,[ 1.    12.    48.997],0
+Frame | turned.042,coil150 | turned.008,coil150,[ 1.    12.    48.997],0
+Frame | turned.042,coil150 | turned.009,coil150,[ 1.    12.    48.997],0
+Frame | turned.042,coil150 | turned.010,coil150,[ 1.    12.    48.997],0
+Frame | turned.042,coil150 | turned.011,coil150,[ 1.    12.    48.997],0
+Frame | turned.042,coil150 | turned.012,coil150,[ 0.1   12.    48.997],0
+Frame | body.068,coil150 | turned,coil150,[13.4 15.  17. ],0
+Frame | body.068,coil150 | turned.001,coil150,[ 1.1 15.  17. ],0
+Frame | body.068,coil150 | turned.002,coil150,[ 1.1 15.  17. ],0
+Frame | body.068,coil150 | turned.003,coil150,[ 1. 15. 17.],0
+Frame | body.068,coil150 | turned.004,coil150,[ 1. 15. 17.],0
+Frame | body.068,coil150 | turned.005,coil150,[ 1. 15. 17.],0
+Frame | body.068,coil150 | turned.006,coil150,[ 1. 15. 17.],0
+Frame | body.068,coil150 | turned.007,coil150,[ 1. 15. 17.],0
+Frame | body.068,coil150 | turned.008,coil150,[ 1. 15. 17.],0
+Frame | body.068,coil150 | turned.009,coil150,[ 1. 15. 17.],0
+Frame | body.068,coil150 | turned.010,coil150,[ 1. 15. 17.],0
+Frame | body.068,coil150 | turned.011,coil150,[ 1. 15. 17.],0
+Frame | body.068,coil150 | turned.012,coil150,[ 1. 15. 17.],0
+Frame | body.068,coil-196 | turned,coil-196,[16.  15.  13.2],0
+Frame | body.068,coil-196 | turned.001,coil-196,[16.  15.   1.1],0
+Frame | body.068,coil-196 | turned.002,coil-196,[16.  15.   0.6],0
+Frame | body.068,coil-196 | turned.003,coil-196,[16. 15.  1.],0
+Frame | body.068,coil-196 | turned.004,coil-196,[16. 15.  1.],0
+Frame | body.068,coil-196 | turned.005,coil-196,[16. 15.  1.],0
+Frame | body.068,coil-196 | turned.006,coil-196,[16. 15.  1.],0
+Frame | body.068,coil-196 | turned.007,coil-196,[16. 15.  1.],0
+Frame | body.068,coil-196 | turned.008,coil-196,[16. 15.  1.],0
+Frame | body.068,coil-196 | turned.009,coil-196,[16. 15.  1.],0
+Frame | body.068,coil-196 | turned.010,coil-196,[16. 15.  1.],0
+Frame | body.068,coil-196 | turned.011,coil-196,[16. 15.  1.],0
+Frame | body.068,coil-196 | turned.012,coil-196,[16. 15.  1.],0
+Frame | turned.046,coil150 | turned,coil150,[11.7   12.    48.647],0
+Frame | turned.046,coil150 | turned.001,coil150,[ 1.1   12.    48.997],0
+Frame | turned.046,coil150 | turned.003,coil150,[ 1.    12.    48.997],0
+Frame | turned.046,coil150 | turned.004,coil150,[ 1.    12.    48.997],0
+Frame | turned.046,coil150 | turned.005,coil150,[ 1.    12.    48.997],0
+Frame | turned.046,coil150 | turned.006,coil150,[ 1.    12.    48.997],0
+Frame | turned.046,coil150 | turned.007,coil150,[ 1.    12.    48.997],0
+Frame | turned.046,coil150 | turned.008,coil150,[ 1.    12.    48.997],0
+Frame | turned.046,coil150 | turned.009,coil150,[ 1.    12.    48.997],0
+Frame | turned.046,coil150 | turned.010,coil150,[ 1.    12.    48.997],0
+Frame | turned.046,coil150 | turned.011,coil150,[ 1.    12.    48.997],0
+Frame | turned.046,coil150 | turned.012,coil150,[ 0.1   12.    48.997],0
+Frame | body.069,coil150 | turned,coil150,[13.4 15.  17. ],0
+Frame | body.069,coil150 | turned.001,coil150,[ 1.1 15.  17. ],0
+Frame | body.069,coil150 | turned.002,coil150,[ 1.1 15.  17. ],0
+Frame | body.069,coil150 | turned.003,coil150,[ 1. 15. 17.],0
+Frame | body.069,coil150 | turned.004,coil150,[ 1. 15. 17.],0
+Frame | body.069,coil150 | turned.005,coil150,[ 1. 15. 17.],0
+Frame | body.069,coil150 | turned.006,coil150,[ 1. 15. 17.],0
+Frame | body.069,coil150 | turned.007,coil150,[ 1. 15. 17.],0
+Frame | body.069,coil150 | turned.008,coil150,[ 1. 15. 17.],0
+Frame | body.069,coil150 | turned.009,coil150,[ 1. 15. 17.],0
+Frame | body.069,coil150 | turned.010,coil150,[ 1. 15. 17.],0
+Frame | body.069,coil150 | turned.011,coil150,[ 1. 15. 17.],0
+Frame | body.069,coil150 | turned.012,coil150,[ 1. 15. 17.],0
+Frame | body.069,coil-196 | turned,coil-196,[16.  15.  13.2],0
+Frame | body.069,coil-196 | turned.001,coil-196,[16.  15.   1.1],0
+Frame | body.069,coil-196 | turned.002,coil-196,[16.  15.   0.6],0
+Frame | body.069,coil-196 | turned.003,coil-196,[16. 15.  1.],0
+Frame | body.069,coil-196 | turned.004,coil-196,[16. 15.  1.],0
+Frame | body.069,coil-196 | turned.005,coil-196,[16. 15.  1.],0
+Frame | body.069,coil-196 | turned.006,coil-196,[16. 15.  1.],0
+Frame | body.069,coil-196 | turned.007,coil-196,[16. 15.  1.],0
+Frame | body.069,coil-196 | turned.008,coil-196,[16. 15.  1.],0
+Frame | body.069,coil-196 | turned.009,coil-196,[16. 15.  1.],0
+Frame | body.069,coil-196 | turned.010,coil-196,[16. 15.  1.],0
+Frame | body.069,coil-196 | turned.011,coil-196,[16. 15.  1.],0
+Frame | body.069,coil-196 | turned.012,coil-196,[16. 15.  1.],0
+Frame | turned.054,coil-150 | turned,coil-150,[12.    12.     6.747],0
+Frame | turned.054,coil-150 | turned.001,coil-150,[ 0.1   12.     7.097],0
+Frame | turned.054,coil-150 | turned.002,coil-150,[ 0.1   12.     7.097],0
+Frame | turned.054,coil-150 | turned.003,coil-150,[ 1.    12.     7.097],0
+Frame | turned.054,coil-150 | turned.004,coil-150,[ 1.    12.     7.097],0
+Frame | turned.054,coil-150 | turned.005,coil-150,[ 1.    12.     7.097],0
+Frame | turned.054,coil-150 | turned.006,coil-150,[ 1.    12.     7.097],0
+Frame | turned.054,coil-150 | turned.007,coil-150,[ 1.    12.     7.097],0
+Frame | turned.054,coil-150 | turned.008,coil-150,[ 1.    12.     7.097],0
+Frame | turned.054,coil-150 | turned.009,coil-150,[ 1.    12.     7.097],0
+Frame | turned.054,coil-150 | turned.010,coil-150,[ 1.    12.     7.097],0
+Frame | turned.054,coil-150 | turned.011,coil-150,[ 1.    12.     7.097],0
+Frame | turned.054,coil-150 | turned.012,coil-150,[ 1.    12.     7.097],0
+Frame | turned.062,coil150 | turned,coil150,[12.    12.     6.747],0
+Frame | turned.062,coil150 | turned.001,coil150,[ 0.1   12.     7.097],0
+Frame | turned.062,coil150 | turned.002,coil150,[ 0.1   12.     7.097],0
+Frame | turned.062,coil150 | turned.003,coil150,[ 1.    12.     7.097],0
+Frame | turned.062,coil150 | turned.004,coil150,[ 1.    12.     7.097],0
+Frame | turned.062,coil150 | turned.005,coil150,[ 1.    12.     7.097],0
+Frame | turned.062,coil150 | turned.006,coil150,[ 1.    12.     7.097],0
+Frame | turned.062,coil150 | turned.007,coil150,[ 1.    12.     7.097],0
+Frame | turned.062,coil150 | turned.008,coil150,[ 1.    12.     7.097],0
+Frame | turned.062,coil150 | turned.009,coil150,[ 1.    12.     7.097],0
+Frame | turned.062,coil150 | turned.010,coil150,[ 1.    12.     7.097],0
+Frame | turned.062,coil150 | turned.011,coil150,[ 1.    12.     7.097],0
+Frame | turned.062,coil150 | turned.012,coil150,[ 1.    12.     7.097],0
+Frame | turned.078,DM1 | turned.001,DM1,[0.2 8.  8. ],0
+Frame | turned.078,DM1 | turned.002,DM1,[0.2 8.  8. ],0
+Frame | turned.083,DM-1 | turned.001,DM-1,[0.2 8.  8. ],0
+Frame | turned.083,DM-1 | turned.002,DM-1,[0.2 8.  8. ],0

@@ -1,0 +1,39 @@
+flowchart TD
+    S8["第8步<br/>任务与物理需求"]
+    S9["第9步<br/>原子、能级与物理方案"]
+    S10["第10步<br/>兼容性研究"]
+
+    S8 & S9 & S10 --> START["第11步<br/>部件级物理性能与极限"]
+
+    START --> A["11A<br/>原子来源与持续供给"]
+    START --> B["11B<br/>囚禁、冷却与存储"]
+
+    A -->|"原子初始状态"| B
+
+    B --> C["11C<br/>单比特操控"]
+    B --> D["11D<br/>多比特纠缠"]
+    B --> E["11E<br/>搬运与态转移"]
+    B --> F["11F<br/>读出与恢复"]
+
+    F -->|"损失与补给需求"| A
+
+    D & F --> H["11H<br/>光子接口与模块互联"]
+    H -->|"远程纠缠成本"| E
+
+    C & D & E & F --> G["11G<br/>纠错编码与容错逻辑操作"]
+
+    G -->|"逻辑操作与保护成本"| T["11T<br/>非Clifford操作与资源供应"]
+    T -->|"换码与特殊编码要求"| G
+
+    G & T & H --> STOP{"暂停<br/>共同检查研究成果与遗漏"}
+
+    STOP -.->|"另行商议"| I["11I<br/>汇总方式待定"]
+
+    I -.-> S12["第12步<br/>整机物理设计"]
+
+    style START fill:#dbeafe,stroke:#2563eb
+    style G fill:#ede9fe,stroke:#7c3aed
+    style T fill:#fce7f3,stroke:#db2777
+    style STOP fill:#fef3c7,stroke:#d97706
+    style I fill:#f3f4f6,stroke:#9ca3af,stroke-dasharray:5 5
+    style S12 fill:#dcfce7,stroke:#16a34a

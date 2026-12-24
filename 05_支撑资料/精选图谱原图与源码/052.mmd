@@ -1,0 +1,17 @@
+flowchart TD
+    A["A 可重构里德堡"] --> H1
+    B["B 双电子擦除"] --> H1
+    D["D 光学腔读出"] --> H1
+
+    H1["H1 单模块参考架构"] --> H2["H2 增加共享晶格存储"]
+    H1 --> H3["H3 扩展为光子互联双模块"]
+
+    C["C 低能晶格"] --> H2
+    D --> H3
+
+    E["E 原生多体操作"] -.待验证的工厂升级方案.-> H1
+    F["F 集体光学"] -.待验证的光子接口方案.-> H3
+
+    style H1 fill:#dcfce7,stroke:#16a34a
+    style H2 fill:#dbeafe,stroke:#2563eb
+    style H3 fill:#ede9fe,stroke:#7c3aed

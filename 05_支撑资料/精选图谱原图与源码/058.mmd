@@ -1,0 +1,41 @@
+flowchart TD
+    A["第8步<br/>计算任务与物理需求"]
+    B["第9步<br/>R、Y、RC及探索方案"]
+    C["第10步<br/>兼容性与冲突解决"]
+
+    A --> D
+    B --> D
+    C --> D
+
+    D["第11步<br/>建立部件级物理性能模型"]
+
+    D --> E["11A 原子供给"]
+    D --> F["11B 囚禁、冷却与存储"]
+    D --> G["11C 单比特门与寻址"]
+    D --> H["11D 多比特纠缠"]
+    D --> I["11E 搬运与量子态转移"]
+    D --> J["11F 读出、擦除与重置"]
+
+    F --> G
+    F --> H
+    F --> I
+    F --> J
+
+    G --> K["11G 容错操作与非Clifford资源"]
+    H --> K
+    I --> K
+    J --> K
+
+    H --> L["11H 光子接口与模块互联"]
+    J --> L
+
+    E --> M["11I 统一参数库与性能边界"]
+    F --> M
+    K --> M
+    L --> M
+
+    M --> N["第12步<br/>整机物理设计"]
+
+    style D fill:#dbeafe,stroke:#2563eb
+    style M fill:#dcfce7,stroke:#16a34a
+    style N fill:#fef3c7,stroke:#d97706

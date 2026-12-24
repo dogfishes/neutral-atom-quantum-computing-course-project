@@ -1,0 +1,7 @@
+layers 117 Counter({1: 97, 3: 17, 7: 3}) total us 390983 GB1bank 3.01137125 GB2banks 4.0675775
+verify72 0.04 72 15 60 lost [] Tkin 16.03
+verify74 0.08 74 15 60 lost [] Tkin 17.85
+verify75 0.08 75 15 60 lost [] Tkin 15.03
+verify76 0.08 76 15 60 lost [] Tkin 19.82
+verify77 0.08 77 15 60 lost [] Tkin 16.65
+verify78 0.08 78 15 60 lost [] Tkin 16.6

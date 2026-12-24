@@ -1,0 +1,24 @@
+flowchart TD
+    A["G1 编码数学结构"]
+    B["G2 逻辑态制备与测量"]
+    C["G3 纠错电路与时序"]
+    D["G4 错误传播与解码"]
+    E["G5 逻辑Clifford门"]
+    F["G6 编码间转移"]
+    G["G7 统一物理条件下比较"]
+
+    A --> B
+    A --> C
+    C --> D
+    B & C & D --> E
+    E --> F
+    B & D & E & F --> G
+
+    D -->|"发现容错缺陷"| C
+    F -->|"提出新接口需求"| B
+
+    G --> H["向11T提供编码能力与成本"]
+
+    style A fill:#dbeafe,stroke:#2563eb
+    style D fill:#fee2e2,stroke:#dc2626
+    style G fill:#dcfce7,stroke:#16a34a

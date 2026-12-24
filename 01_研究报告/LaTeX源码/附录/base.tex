@@ -1,0 +1,16 @@
+\documentclass[UTF8,11pt,a4paper,fontset=windows]{ctexart}
+\usepackage[left=23mm,right=23mm,top=23mm,bottom=22mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amsfonts,graphicx,booktabs,tabularx,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{132F45}\definecolor{sea}{HTML}{006E72}\definecolor{fog}{HTML}{E9F4F3}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={S126-R / \docname（阶段 IV-H 逻辑重构版）},pdfsubject={阶段 IV-H 逻辑重构版（基于 IV-G / R9）}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\color{sea}S126-R\quad / \quad \docname}\fancyhead[R]{\small\color{ink}阶段 IV-H 逻辑重构版（基于 IV-G / R9）}
+\fancyfoot[L]{\footnotesize\color{sea}光学讨论班\quad / \quad 设计与数值研究\quad · \quad 配合主报告 IV-H 使用}\fancyfoot[R]{\thepage}
+\setlength\parindent{0pt}\setlength\parskip{6pt}\renewcommand\arraystretch{1.32}
+\newcommand{\pg}[3]{\clearpage\pdfbookmark[1]{#2}{#1}\hypertarget{a#1}{}{\large\sffamily\bfseries\color{sea}#1\quad / \quad \docname\par}{\LARGE\bfseries #2\par}\vspace{2mm}{\setlength\fboxsep{9pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-18pt}{\bfseries #3}}}\par}
+\newcommand{\sub}[1]{\par\vspace{1mm}{\large\bfseries\color{sea}#1}\par}
+\newcommand{\src}[1]{\par\vfill{\footnotesize\color{sea}\hrule\vspace{2mm}查证\quad #1\par}}
+\newcommand{\pic}[3]{\centerline{\includegraphics[width=#1\linewidth,height=53mm,keepaspectratio]{fig/#2.jpg}}{\small\color{sea}#3\par}}
+\newcommand{\go}[2]{\hyperlink{a#1}{#1\quad #2}}
+\newcommand{\refitem}[4]{\par\textbf{\color{sea}#1}\quad\href{#2}{#3}\par{\small #4\par}}
+\setlength{\emergencystretch}{3em}
+\xeCJKDeclareCharClass{CJK}{"2163}

@@ -1,0 +1,27 @@
+7 pivots [0, 1, 2, 3] checks [('X', 75), ('X', 102)] CX 21 faults 352 Counter({'reject': 246, 'single': 78, 'clean': 28})
+15 pivots [0, 1, 2, 3, 7] checks [('Z', 24434), ('Z', 12712), ('X', 11602), ('Z', 30), ('X', 7777), ('X', 19252)] CX 85 faults 1368 Counter({'reject': 1176, 'single': 124, 'clean': 68})
+distance, transversal H,CX,Tdag and readout columns PASS
+both Kraus maps PASS. Keep a=0 and track Z^b
+switch atoms,events,CZ,H,pre_ms,total_ms,other_static,gate_spectator 60 2620 169 422 384.882 424.887 3.0 9.5
+no CZ fault proxy [0.16350309342076574, 0.7343960775639106] 36 survival 0.7937956647788501
+inject atoms,events,CZ,H,pre_ms,total_ms,other_static,gate_spectator 60 2606 169 422 382.334 422.339 3.0 9.5
+no CZ fault proxy [0.16350309342076574, 0.7343960775639106] 36 survival 0.7950101477053693
+echo count,guard 676 213.5
+switch faults 4086 Counter({('CZ', 'reject'): 1792, ('CZ', 'clean_read'): 743, ('H', 'reject'): 703, ('H', 'clean_read'): 563, ('input', 'reject'): 98, ('input', 'clean_read'): 82, ('T', 'clean_read'): 45, ('read', 'clean_read'): 36, ('read', 'reject'): 24})
+echo count,guard 676 213.5
+inject faults 4086 Counter({('CZ', 'reject'): 1792, ('CZ', 'clean_read'): 743, ('H', 'reject'): 703, ('H', 'clean_read'): 563, ('input', 'reject'): 98, ('input', 'clean_read'): 82, ('T', 'clean_read'): 45, ('read', 'clean_read'): 36, ('read', 'reject'): 24})
+all 24 monitor pass, perfect readout (baseline / exploratory) 0.09627791047978558 0.665721287041672
+T-only Z fault, physical vs recovered 0.001 0.00010367898872736048
+T-only Z fault, physical vs recovered 0.01 0.009256294988564211
+T-only Z fault, physical vs recovered 0.03 0.06499241740176077
+echo count,guard 676 213.5
+Ybasis instead of final H: [1, 6, 11, 16, 21, 103, 108]
+switch faults 4086 Counter({('CZ', 'reject'): 1792, ('CZ', 'clean_read'): 743, ('H', 'reject'): 703, ('H', 'clean_read'): 542, ('input', 'reject'): 98, ('input', 'clean_read'): 82, ('T', 'clean_read'): 45, ('read', 'clean_read'): 36, ('read', 'reject'): 24, ('Ybasis', 'clean_read'): 21})
+echo count,guard 676 213.5
+Ybasis instead of final H: [4, 9, 14, 19, 24, 100, 105]
+inject faults 4086 Counter({('CZ', 'reject'): 1792, ('CZ', 'clean_read'): 743, ('H', 'reject'): 703, ('H', 'clean_read'): 542, ('input', 'reject'): 98, ('input', 'clean_read'): 82, ('T', 'clean_read'): 45, ('read', 'clean_read'): 36, ('read', 'reject'): 24, ('Ybasis', 'clean_read'): 21})
+direct only duration ms 28.628
+direct waveform GB with two loading banks 2.2558024999999997 of 4.294967296
+switch waveform GB with two loading banks 4.2370975 of 4.294967296
+inject waveform GB with two loading banks 4.2243575 of 4.294967296
+common sign inversion: logical Tdag, XX and YX contrasts 0.7071067811865476 -0.7071067811865476

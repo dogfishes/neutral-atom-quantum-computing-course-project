@@ -1,0 +1,14 @@
+40 inputs match. Rebuilt B5, differences and assembly revisions.
+冻结输入 分组 X -13.281 pp
+冻结输入 分组 Z -10.559 pp
+冻结输入 逐位 X -16.479 pp
+冻结输入 逐位 Z -12.036 pp
+假设改善 分组 X 1.242 pp
+假设改善 分组 Z 1.639 pp
+假设改善 逐位 X -2.747 pp
+假设改善 逐位 Z -0.14 pp
+A0_Fold28 235 161 10000
+A3c_LocalPatch3_126Slow 2098 1317 10000
+CZ: 72 counts -> 36 rates and 24 gaps with sampling intervals.
+P(+X), P(+Y): 0.8535533905932738 0.8535533905932738
+OK. No physical simulation rerun.

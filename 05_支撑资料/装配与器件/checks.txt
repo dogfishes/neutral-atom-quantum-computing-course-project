@@ -1,0 +1,24 @@
+BOM 410 2389471.92 2458899.61 69427.68999999994
+pairs 10585 0.0               a         b        gap
+9439       MW03  MW07-arm   0.000000
+9443       MW07  MW07-arm   0.000000
+10166      MW07  loop-196   8.900505
+10443  MW07-arm  loop-115   9.586797
+10441      MW03  loop-115  21.586797
+MW05 556.3 53.3 (np.float64(14.0), 'MW07-arm')
+MW06 419.4 190.2 (np.float64(171.0), 'MW04')
+MW07dc 921.6 578.4 (np.float64(211.5), 'S19-01')
+MW08 300.8 308.8 (np.float64(198.78281177872327), 'MW04')
+new vs rays 49.0
+all vs new ['1-', 'beam', 'MW03', np.float64(28.522571785535497)]
+wire vs coil MW05 (np.float64(65.22126557878819), '-115')
+wire vs coil MW06 (np.float64(344.54933319236835), '-196')
+wire vs coil MW07dc (np.float64(367.3753655973046), '-196')
+wire vs coil MW08 (np.float64(1100.665921745875), '-196')
+wire-wire MW05 MW06 107.0
+wire-wire MW05 MW07dc 79.1
+wire-wire MW05 MW08 822.3
+wire-wire MW06 MW07dc 82.0
+wire-wire MW06 MW08 447.8
+wire-wire MW07dc MW08 327.5
+GLB nodes 226

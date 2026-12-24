@@ -1,0 +1,44 @@
+\documentclass[UTF8,11pt,a4paper,fontset=windows]{ctexart}
+\usepackage[left=23mm,right=23mm,top=23mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{graphicx,xcolor,booktabs,tabularx,amsmath,fancyhdr,tikz,hyperref}
+\definecolor{ink}{HTML}{132F45}\definecolor{sea}{HTML}{006E72}\definecolor{sun}{HTML}{A24720}\definecolor{fog}{HTML}{E9F4F3}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={S126-R 中性原子量子计算机设计与验证（阶段 IV-H 逻辑重构版）},pdfsubject={阶段 IV-H 逻辑重构版（基于 IV-G / R9）}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\color{sea}S126-R\quad / \quad 中性原子量子计算机}\fancyhead[R]{\small\color{ink}\chap}
+\fancyfoot[L]{\footnotesize\color{sea}光学讨论班\quad · \quad 研究报告 \quad / \quad 阶段 IV-H 逻辑重构版（基于 IV-G / R9）}\fancyfoot[R]{\thepage}
+\newcommand{\chap}{研究摘要}
+\setlength\parindent{0pt}\setlength\parskip{6pt}
+\renewcommand\arraystretch{1.35}
+\newcommand{\pg}[3]{\clearpage\renewcommand{\chap}{#1}\hypertarget{p\thepage}{}\pdfbookmark[1]{#2}{p\thepage}{\color{sea}\sffamily\bfseries #1}\par{\LARGE\bfseries #2\par}\vspace{2mm}{\setlength\fboxsep{9pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-18pt}{\bfseries #3}}}\par}
+\newcommand{\sub}[1]{\par\vspace{1mm}{\large\bfseries\color{sea}#1}\par\nopagebreak}
+\newcommand{\captext}[1]{{\small\color{sea}#1\par}}
+\newcommand{\src}[1]{\par\vfill{\footnotesize\color{sea}\hrule\vspace{2mm}依据\quad #1\par}}
+\newcommand{\pic}[3]{\par\centerline{\includegraphics[width=#1\linewidth,height=75mm,keepaspectratio]{fig/#2.jpg}}\captext{#3}}
+\newcommand{\dual}[3]{\par\centerline{\includegraphics[width=.49\linewidth]{fig/#1.jpg}\hfill\includegraphics[width=.49\linewidth]{fig/#2.jpg}}\captext{#3}}
+\newcommand{\flow}[4]{\par\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\lab in {0/{#1},1/{#2},2/{#3},3/{#4}}{
+\node[rounded corners=2pt,fill=ink,text=white,minimum height=1.25cm,text width=3.32cm,align=center,font=\small] at (4.15*\i,0) {\lab};}
+\foreach \i in {0,1,2}{\draw[->,thick,sea] (4.15*\i+1.8,0)--++(.55,0);}
+\end{tikzpicture}\par}
+\begin{document}\color{ink}
+\thispagestyle{empty}
+{\sffamily\bfseries\color{sea}\large 光学讨论班\quad / \quad 原子分子光物理与量子信息}\par\vspace{12mm}
+{\fontsize{40}{48}\selectfont\bfseries S126-R}\par
+{\huge\bfseries 中性原子量子计算机的设计与验证}\par
+{\large 从光镊装载到两个逻辑块的关联测量}\par\vspace{5mm}
+\centerline{\includegraphics[width=\linewidth]{fig/overview.jpg}}
+\captext{整机外观渲染图，展示科学区与供光平台；局部装配以修订后的三维模型为准。}
+\vfill
+{\Large\bfseries 126 颗目标原子\quad / \quad 两个距离 5 码块\quad / \quad 五次逻辑受控非门}\par
+设计与数值研究 \quad · \quad 架构冻结版 \quad · \quad 阶段 IV-H 逻辑重构版（基于 IV-G / R9）\par
+\input{abstract}
+\input{path}
+\input{machine}
+\input{physics}
+\input{results}
+\input{power}
+\input{physicalT}
+\input{logicalT}
+\input{protectedT}
+\input{decision}
+\input{inputdata}
+\end{document}
