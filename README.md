@@ -81,9 +81,9 @@
 | --- | :---: | :---: | --- |
 | `S126-R_Video_1080p24_HardSub_Final.mp4` | 121.17 MB | `453906727DB6` | 最终汇报成片（内嵌硬字幕，推荐直接观看） |
 | `S126-R_Video_1080p24_NoSub_Master.mp4` | 117.21 MB | `BB1299EA9B02` | 纯净无字幕母版（可外挂 `02_科普视频与工程/S126-R_中文字幕.srt`） |
-| `S126-R_Electronic_Attachments_IV-F.zip` | 70.44 MB | `008CD8A3E23B` | 完整电子附件包（1,957 项，含一键 `复算.py` 与全部历史仿真切片） |
+| `S126-R_Electronic_Attachments.zip` | 70.44 MB | `008CD8A3E23B` | 完整电子附件包（1,957 项，含一键 `复算.py` 与全部历史仿真切片） |
 
-> 解压 `S126-R_Electronic_Attachments_IV-F.zip` 后，参考 [复现指南.md](04_三维模型与器件检索/复现指南.md) 运行 `python -B -X utf8 复算.py` 即可核对报告核心表格与指纹；视频工程复现见 [工程与复现清单.md](02_科普视频与工程/工程与复现清单.md)。
+> 解压 `S126-R_Electronic_Attachments.zip` 后，参考 [复现指南.md](04_三维模型与器件检索/复现指南.md) 运行 `python -B -X utf8 复算.py` 即可核对报告核心表格与指纹；视频工程复现见 [工程与复现清单.md](02_科普视频与工程/工程与复现清单.md)。
 
 ---
 

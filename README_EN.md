@@ -81,9 +81,9 @@ Because they exceed GitHub's standard `100 MB` file limit (or bundle many archiv
 | --- | :---: | :---: | --- |
 | `S126-R_Video_1080p24_HardSub_Final.mp4` | 121.17 MB | `453906727DB6` | Final video with burned-in Chinese subtitles (recommended) |
 | `S126-R_Video_1080p24_NoSub_Master.mp4` | 117.21 MB | `BB1299EA9B02` | Clean master without subtitles (pair with `02_科普视频与工程/S126-R_中文字幕.srt`) |
-| `S126-R_Electronic_Attachments_IV-F.zip` | 70.44 MB | `008CD8A3E23B` | Full reproduction archive (1,957 files, one-click `复算.py` & archival slices) |
+| `S126-R_Electronic_Attachments.zip` | 70.44 MB | `008CD8A3E23B` | Full reproduction archive (1,957 files, one-click `复算.py` & archival slices) |
 
-> After extracting `S126-R_Electronic_Attachments_IV-F.zip`, follow [复现指南.md](04_三维模型与器件检索/复现指南.md) and run `python -B -X utf8 复算.py` to verify the core report tables and checksums. For the video pipeline, see [工程与复现清单.md](02_科普视频与工程/工程与复现清单.md).
+> After extracting `S126-R_Electronic_Attachments.zip`, follow [复现指南.md](04_三维模型与器件检索/复现指南.md) and run `python -B -X utf8 复算.py` to verify the core report tables and checksums. For the video pipeline, see [工程与复现清单.md](02_科普视频与工程/工程与复现清单.md).
 
 ---
 
